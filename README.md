@@ -28,7 +28,7 @@ A estrutura do site já contempla quatro formatos:
 | Formato | Descrição | Status |
 | --- | --- | --- |
 | **Cursos** | Formações progressivas, do fundamento à prática. | Em breve |
-| **Labs** | Ambientes deliberadamente vulneráveis para praticar. | Em breve |
+| **Labs** | Ambientes deliberadamente vulneráveis para praticar. | Em construção |
 | **Walkthroughs** | Resoluções comentadas de máquinas e desafios. | Em breve |
 | **Lives** | Gravações e encontros de resolução de máquinas ao vivo. | Em breve |
 
