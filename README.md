@@ -10,7 +10,7 @@
 <p align="center">
   <a href="https://academy.tytosec.com"><img src="https://img.shields.io/badge/site-academy.tytosec.com-b8ff3c?style=for-the-badge&labelColor=0a0a0c&logo=astro&logoColor=0a0a0c" alt="Site: academy.tytosec.com" /></a>
   <img src="https://img.shields.io/badge/status-em%20desenvolvimento-f4ff5c?style=for-the-badge&labelColor=0a0a0c" alt="Status: em desenvolvimento" />
-  <img src="https://img.shields.io/badge/conte%C3%BAdo-0%20trilhas%20%C2%B7%200%20aulas-7f7f8e?style=for-the-badge&labelColor=0a0a0c" alt="Conteúdo: 0 trilhas e 0 aulas" />
+  <img src="https://img.shields.io/badge/conte%C3%BAdo-0%20trilhas%20%C2%B7%200%20aulas-7f7f8e?style=for-the-badge&labelColor=0a0a0c" alt="Conteúdo: 2 trilhas e 15 labs" />
 </p>
 
 
